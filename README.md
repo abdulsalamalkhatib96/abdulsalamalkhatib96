@@ -18,7 +18,7 @@ I like working on the parts of a system that are hard to see in a demo. What hap
 
 ## Laravel Go
 
-These are independent projects. A stable Go core can have an experimental framework adapter. The [compatibility guide](https://github.com/abdulsalamalkhatib96/abdulsalamalkhatib96/blob/main/PACKAGES.md) links to each tagged version, example and CI workflow.
+These are independent projects. A stable Go core can have an experimental framework adapter. The [compatibility guide](https://github.com/abdulsalamalkhatib96/abdulsalamalkhatib96/blob/main/PACKAGES.md) links to each tagged version, example and CI workflow. You can also [browse the illustrated guide](https://github.com/abdulsalamalkhatib96/abdulsalamalkhatib96/tree/main/cards).
 
 | Area | Packages |
 | --- | --- |
